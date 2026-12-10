@@ -1,0 +1,5 @@
+VPN usage: All employees must connect to the company VPN when working from home or from any public network. Install the VPN client from the IT self-service portal and sign in with your company email and multi-factor code. The VPN disconnects automatically after 12 hours of use and must be reconnected.
+
+Troubleshooting: If the VPN will not connect, first check your internet connection and restart the client. If the problem continues, raise a ticket on the IT help desk with the error message and a screenshot. Do not share your VPN credentials with anyone.
+
+Passwords: Passwords must be at least 14 characters and are changed every 180 days. Reusing any of your last 10 passwords is not allowed. If you forget your password, reset it through the self-service portal or call the help desk on extension 4400.
